@@ -1,0 +1,30 @@
+{
+  "todo_list_name": "To Do",
+  "severity_order": ["CRITICAL", "HIGH", "MEDIUM", "LOW"],
+  "labels": {
+    "CRITICAL": {
+      "color": "red",
+      "name": "🔴 Critical"
+    },
+    "HIGH": {
+      "color": "orange",
+      "name": "🟠 High"
+    },
+    "MEDIUM": {
+      "color": "yellow",
+      "name": "🟡 Medium"
+    },
+    "LOW": {
+      "color": "blue",
+      "name": "🔵 Low"
+    },
+    "BACKEND": {
+      "color": "purple",
+      "name": "Backend"
+    },
+    "FRONTEND": {
+      "color": "green",
+      "name": "Frontend"
+    }
+  }
+}
